@@ -60,7 +60,7 @@ body{font-family:Pretendard,-apple-system,sans-serif;background:var(--bg);color:
 .card h3{font-size:14.5px;font-weight:700;}
 .card .hn{font-size:11.5px;color:var(--muted);margin-top:3px;margin-bottom:18px;}
 .cv{position:relative;height:256px;}
-.cv.tall{height:430px;}
+.cv.tall{height:520px;}
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
 table{width:100%;border-collapse:collapse;font-size:12.5px;}
 th,td{padding:11px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap;}
@@ -95,7 +95,7 @@ td.l,th.l{text-align:left;}tr:hover td{background:var(--soft);}
 <div class="hero"><div class="inner">
 <div class="eyebrow">Movement Lab · Instagram</div>
 <h1>콘텐츠 성과<br>대시보드</h1>
-<div class="sub" id="hsub">@movementlab_project · 게시물 27건 · 2026.02.04 – 07.13 · 스냅샷</div>
+<div class="sub" id="hsub">@movementlab_project · 게시물 33건 · 2026.02.04 – 08.17 · 스냅샷</div>
 <div class="strip">
 <div><span class="k">총 도달</span><b id="hReach">–</b></div>
 <div><span class="k">총 외부 링크 클릭</span><b id="hLink">–</b></div>
@@ -129,7 +129,7 @@ td.l,th.l{text-align:left;}tr:hover td{background:var(--soft);}
 <div class="grid">
 <div class="card"><h3>월별 평균 도달</h3><div class="hn">게시물당</div><div class="cv"><canvas id="moReach"></canvas></div></div>
 <div class="card"><h3>월별 총 외부 링크 클릭</h3><div class="hn">트래픽·문의 유도</div><div class="cv"><canvas id="moLink"></canvas></div></div>
-<div class="card"><h3>월별 평균 저장률</h3><div class="hn">하락 추세 주의</div><div class="cv"><canvas id="moSave"></canvas></div></div>
+<div class="card"><h3>월별 평균 저장률</h3><div class="hn">6월 바닥 → 8월 반등</div><div class="cv"><canvas id="moSave"></canvas></div></div>
 <div class="card"><h3>월별 신규 팔로우</h3><div class="hn">계정 성장 기여</div><div class="cv"><canvas id="moFol"></canvas></div></div>
 </div>
 <div class="card full"><h3>월별 요약</h3><div class="hn" id="moNote"> </div>
@@ -137,9 +137,9 @@ td.l,th.l{text-align:left;}tr:hover td{background:var(--soft);}
 </div>
 
 <div class="pane" id="pf">
-<div class="card full"><h3>게시물별 도달 순위</h3><div class="hn">진한 회색 = 광고 · 연회색 = 콜라보</div><div class="cv tall"><canvas id="pfReach"></canvas></div></div>
+<div class="card full"><h3>게시물별 도달 순위</h3><div class="hn">진한 회색 = 광고 집행 · 연회색 = 오가닉·공동게시(광고 없음)</div><div class="cv tall"><canvas id="pfReach"></canvas></div></div>
 <div class="card full" style="margin-top:16px"><h3>게시물 상세 (최신순)</h3><div class="hn">전체 지표 · 표를 좌우로 스크롤하세요 · 저장률=저장÷도달 · 참여율=(좋아요+댓글+공유+저장)÷도달</div>
-<div class="tscroll"><table><thead><tr><th class="l">게시물</th><th class="l">노출</th><th class="l">유형</th><th>조회</th><th>도달</th><th>좋아요</th><th>댓글</th><th>공유</th><th>리포스트</th><th>저장</th><th>저장률</th><th>참여율</th><th>프로필방문</th><th>팔로우</th><th>외부링크</th></tr></thead><tbody id="pfTb"></tbody></table></div></div>
+<div class="tscroll"><table><thead><tr><th class="l">게시물</th><th class="l">노출 유형</th><th class="l">콘텐츠</th><th>조회</th><th>도달</th><th>좋아요</th><th>댓글</th><th>공유</th><th>리포스트</th><th>저장</th><th>저장률</th><th>참여율</th><th>프로필방문</th><th>팔로우</th><th>외부링크</th></tr></thead><tbody id="pfTb"></tbody></table></div></div>
 </div>
 
 <div class="pane" id="rv">
@@ -156,25 +156,25 @@ td.l,th.l{text-align:left;}tr:hover td{background:var(--soft);}
 </div>
 <div class="block">
 <div class="slabel"><span class="num">01</span><h2>리뷰</h2><span class="d"></span></div>
-<div class="item well"><b>THE MAKERS 인터뷰·콜라보가 저장과 좋아요를 견인했어요.</b> WGNB 백종환(좋아요 491·저장 178), 비트윈스페이스(240). 사람과 만드는 과정 이야기에 가장 깊게 반응했습니다.</div>
-<div class="item well"><b>블루보틀 대형 협업이 폭발했어요.</b> 도달 13.6만·저장 940·링크 6,567. ‘대형 브랜드 협업 + 부스팅 + 링크 유도’가 맞물리면 큰 성과가 난다는 걸 증명했습니다.</div>
-<div class="item well"><b>링크 클릭 누적 1만 회를 넘었어요.</b> 6개월 누적 10,031회(서초 1,160·게임듀오 509·이도다완 366·미리내집 360). 문의로 이어질 트래픽이 꾸준히 발생 중입니다.</div>
-<div class="item well"><b>7월 '스위트 룸' 콜라보가 반등 신호를 냈어요.</b> 공유 33·저장 76(저장률 0.39%)로, 최근 콜라보 중 저장·공유 반응이 가장 좋았습니다. 톤·소재 같은 '결정 정보'형 콘텐츠가 다시 통한다는 신호.</div>
+<div class="item well"><b>8월 'THE USERS — 서우철 대표' 인터뷰가 광고 없이 터졌어요.</b> 도달 65,932·저장 724·공유 598·팔로우 44. 유료 집행 없이 블루보틀 다음으로 큰 도달, 저장·공유는 역대 최고입니다. 사람·과정 이야기(THE MAKERS·USERS)가 가장 강력한 무기임을 재확인했습니다.</div>
+<div class="item well"><b>블루보틀 대형 협업이 여전히 최대 도달이에요.</b> 도달 13.6만·저장 940·링크 6,567. ‘대형 브랜드 협업 + 부스팅 + 링크 유도’가 맞물리면 폭발적 성과가 난다는 걸 증명했습니다.</div>
+<div class="item well"><b>광고 집행이 도달과 트래픽을 견인해요.</b> 광고 글 평균 도달 31,446 vs 오가닉 17,976, 링크 클릭은 광고 글에서 9,995회(전체의 99%). 유료 증폭이 도달·문의 트래픽의 엔진 역할을 하고 있습니다.</div>
+<div class="item well"><b>링크 클릭 누적 1만 회를 넘었어요.</b> 6개월 누적 10,099회(블루보틀 6,567·서초 1,160·게임듀오 509·이도다완 366). 문의로 이어질 트래픽이 꾸준히 발생 중입니다.</div>
 </div>
 <div class="block">
 <div class="slabel"><span class="num">02</span><h2>인사이트</h2><span class="d"></span></div>
-<div class="item ins"><b>저장률이 6월 바닥(0.14%)을 찍고 7월 반등했어요.</b> 월 평균 2월 0.45% → 6월 0.14%까지 떨어졌다가 7월 0.30%로 회복. '스위트 룸'의 저장 반응이 반등을 이끌었습니다 — 되살릴 여지가 있다는 신호입니다.</div>
-<div class="item ins"><b>콜라보는 여전히 트래픽 기회를 덜 살리고 있어요.</b> 7월부터 캡션에 링크가 붙기 시작(전시 12·스위트룸 10회)했지만, 광고 글(이도다완 366·게임듀오 509)에 비하면 아직 미미합니다. 가장 큰 개선 여지.</div>
-<div class="item ins"><b>좋아요만 보면 성과를 오판해요.</b> 좋아요(23~157)와 실제 도달·저장·링크는 따로 움직입니다. 판단 기준은 도달·저장률·링크 클릭이어야 합니다.</div>
-<div class="item ins"><b>도달의 90% 이상이 비팔로워예요.</b> 신규에게는 잘 닿지만 팔로우 전환은 약합니다 — 인지는 되나 관계로는 덜 이어지는 단계.</div>
-<div class="item ins"><b>2월 평균은 이상치(블루보틀)로 부풀려져 있어요.</b> 상단 토글로 제외하면 실제 베이스라인(평균 도달 약 2.0만)이 보입니다.</div>
+<div class="item ins"><b>저장률이 6월 바닥(0.14%)에서 8월 0.47%로 반등했어요.</b> 월 평균 2월 0.45% → 6월 0.14%까지 떨어졌다가 3월 이후 최고치로 회복. 'THE USERS'의 저장 폭발이 반등을 이끌었습니다 — 콘텐츠 질로 되살릴 수 있다는 증거.</div>
+<div class="item ins"><b>오가닉은 저장은 좋은데 트래픽이 거의 0이에요.</b> 오가닉·공동게시 글의 저장률(0.34%)은 광고 글(0.39%)과 거의 같지만, 링크 클릭은 평균 6회로 광고 글(666회)의 1% 수준. 질 좋은 도달이 문의 동선으로 연결되지 못하고 있음 — 가장 큰 개선 여지.</div>
+<div class="item ins"><b>좋아요만 보면 성과를 오판해요.</b> 좋아요와 실제 도달·저장·링크는 따로 움직입니다. 판단 기준은 도달·저장률·링크 클릭이어야 합니다.</div>
+<div class="item ins"><b>8월 신규 팔로우가 반등했어요(65명).</b> 2월 이후 최고이며 'THE USERS' 한 편이 44명을 기여. 좋은 오가닉 콘텐츠가 인지를 넘어 팔로우 전환까지 끌어올린다는 신호입니다.</div>
+<div class="item ins"><b>2월 평균은 이상치(블루보틀)로 부풀려져 있어요.</b> 상단 토글로 제외하면 실제 베이스라인(평균 도달 약 2.06만)이 보입니다.</div>
 </div>
 <div class="block">
 <div class="slabel"><span class="num">03</span><h2>액션</h2><span class="d"></span></div>
-<div class="item act"><b>1. 콜라보 게시물 캡션에 프로필 링크 유도(CTA)를 기본 포함한다.</b><br>7월부터 콜라보에 링크가 붙기 시작했지만(10~12회) 아직 광고 대비 미미하다. “프로젝트 문의 ▶ 프로필 링크”를 첫 줄에 고정해 클릭을 끌어올린다. <span class="chip">담당 콘텐츠 · 이번 주 발행분부터</span><span class="pchip">원칙 ④ 전환 동선</span></div>
-<div class="item act"><b>2. 'THE MAKERS' 인터뷰 콘텐츠를 월 1회 정기 발행한다.</b><br>저장·좋아요 최고 성과인 인터뷰형을 고정 코너로 편성해 팬과 저장을 누적한다. <span class="chip">담당 기획 · 월 1회</span><span class="pchip">원칙 ③ 레퍼런스화 · ⑤ 복리</span></div>
-<div class="item act"><b>3. 모든 게시물에 '저장 유발' 정보 슬라이드 1컷을 추가한다.</b><br>7월 '스위트 룸'의 톤·소재 정보가 저장률 반등(0.14%→0.39%)을 이끌었다. 도면·치수·소재·가격대·구성 팁 같은 레퍼런스 정보를 1장씩 고정해 반등을 이어간다. <span class="chip">담당 디자인 · 다음 발행분부터</span><span class="pchip">원칙 ③ 레퍼런스화</span></div>
-<div class="item act"><b>4. 대형 브랜드 협업은 '콜라보 + 부스팅 + 링크 CTA' 3요소를 함께 집행한다.</b><br>대형 소비재 브랜드는 ‘도달용’으로, 설계·건축 스튜디오 협업을 우선순위로 둔다(업계 도달의 질↑). <span class="chip">담당 마케팅 · 차기 협업</span><span class="pchip">원칙 ① 도달의 질</span></div>
+<div class="item act"><b>1. 오가닉·공동게시 글 캡션에 프로필 링크 유도(CTA)를 기본 포함한다.</b><br>저장은 높은데 링크 클릭이 평균 6회뿐인 오가닉 글에 “프로젝트 문의 ▶ 프로필 링크”를 첫 줄에 고정해 질 좋은 도달을 문의로 연결한다. <span class="chip">담당 콘텐츠 · 이번 주 발행분부터</span><span class="pchip">원칙 ④ 전환 동선</span></div>
+<div class="item act"><b>2. 'THE MAKERS / THE USERS' 인물 인터뷰를 월 1회 정기 편성한다.</b><br>저장·공유·팔로우 최고 성과인 인터뷰형(백종환·서우철)을 고정 코너로. 오가닉만으로도 6만 도달이 가능함을 8월이 증명했다. <span class="chip">담당 기획 · 월 1회</span><span class="pchip">원칙 ③ 레퍼런스화 · ⑤ 복리</span></div>
+<div class="item act"><b>3. 모든 게시물에 '저장 유발' 정보 슬라이드 1컷을 추가한다.</b><br>8월 반등을 이어가도록 도면·치수·소재·가격대·구성 팁 같은 레퍼런스 정보를 1장씩 고정 삽입한다. <span class="chip">담당 디자인 · 다음 발행분부터</span><span class="pchip">원칙 ③ 레퍼런스화</span></div>
+<div class="item act"><b>4. 광고는 도달·전환 목표 글에 집중 집행한다.</b><br>링크 클릭의 99%가 광고 글에서 나온다. 대형 협업·문의 전환이 목표인 글에 ‘협업 + 부스팅 + 링크 CTA’ 3요소를 함께 집행하고, 오가닉은 저장·레퍼런스 자산으로 운용한다. <span class="chip">담당 마케팅 · 차기 협업</span><span class="pchip">원칙 ① 도달의 질</span></div>
 </div>
 </div>
 
@@ -184,42 +184,48 @@ td.l,th.l{text-align:left;}tr:hover td{background:var(--soft);}
 <script>
 const INK="#1d1d1d",COLL="#C2BDB2";
 const RAW=[
-["2026-02-04","광고","스토리형",31,0,5,0,7,5280,3555,0,6,null,false],
-["2026-02-06","광고","프로젝트형",951,5,166,5,940,294336,136058,463,191,6567,true],
-["2026-02-11","콜라보","프로젝트형",99,0,12,2,29,36465,15936,52,2,null,false],
-["2026-02-16","콜라보","프로젝트형",140,0,12,0,95,34126,16717,54,6,1,false],
-["2026-02-23","광고","프로젝트형",246,1,31,0,130,42383,20925,90,19,28,false],
-["2026-03-02","콜라보","프로젝트형",178,3,21,4,90,26898,12667,57,8,4,false],
-["2026-03-16","콜라보","프로젝트형",167,0,15,2,92,28024,12641,49,14,1,false],
-["2026-03-23","광고","프로젝트형",91,0,12,0,52,37358,16944,35,10,257,false],
-["2026-03-30","광고","프로젝트형",151,0,24,0,134,42578,20625,87,18,37,false],
-["2026-04-03","콜라보","프로젝트형",44,0,6,0,20,25472,12986,14,0,null,false],
-["2026-04-06","광고","프로젝트형",116,0,12,0,43,43813,22328,38,5,21,false],
-["2026-04-13","광고","프로젝트형",158,0,42,0,135,41829,20332,68,13,161,false],
-["2026-04-20","콜라보","스토리형",240,2,18,0,38,33749,13677,null,null,null,false],
-["2026-04-28","콜라보","프로젝트형",39,0,0,2,11,15912,6755,17,2,1,false],
-["2026-05-04","콜라보","프로젝트형",60,0,15,1,45,34178,16247,35,5,2,false],
-["2026-05-11","광고","프로젝트형",178,0,34,0,96,67479,32448,65,11,194,false],
-["2026-05-13","콜라보","스토리형",491,0,24,2,178,39920,18163,null,null,null,false],
-["2026-05-18","광고","렌탈형",77,0,8,4,76,62877,31169,33,11,1160,false],
-["2026-05-21","광고","프로젝트형",76,2,19,0,67,52113,28516,18,7,335,false],
-["2026-05-25","콜라보","프로젝트형",157,0,35,31,70,66775,26663,170,8,null,false],
-["2026-06-01","광고","프로젝트형",87,1,8,4,52,85045,52353,48,6,509,false],
-["2026-06-08","광고","렌탈형",105,0,23,4,60,58489,34174,15,8,360,false],
-["2026-06-15","콜라보","프로젝트형",23,1,8,0,9,19643,8436,14,2,null,false],
-["2026-06-22","콜라보","프로젝트형",67,0,12,1,20,33235,14341,29,3,5,false],
-["2026-06-29","광고","프로젝트형",70,0,7,0,37,38832,20417,36,5,366,false],
-["2026-07-06","콜라보","프로젝트형",59,0,15,0,24,32181,11580,32,1,12,false],
-["2026-07-13","콜라보","프로젝트형",92,0,33,2,76,40763,19686,158,6,10,false],
+["2026-02-04","오가닉+광고","스토리형",31,0,5,0,7,5280,3555,0,6,null,false],
+["2026-02-06","파트너 공동게시+광고","프로젝트형",951,5,166,5,940,294336,136058,463,191,6567,true],
+["2026-02-11","자사 공동게시","프로젝트형",99,0,12,2,29,36465,15936,52,2,null,false],
+["2026-02-16","자사 공동게시","프로젝트형",140,0,12,0,95,34126,16717,54,6,1,false],
+["2026-02-23","자사 공동게시+광고","프로젝트형",246,1,31,0,130,42383,20925,90,19,28,false],
+["2026-03-02","자사 공동게시","프로젝트형",178,3,21,4,90,26898,12667,57,8,4,false],
+["2026-03-16","자사 공동게시","프로젝트형",167,0,15,2,92,28024,12641,49,14,1,false],
+["2026-03-23","자사 공동게시+광고","프로젝트형",91,0,12,0,52,37358,16944,35,10,257,false],
+["2026-03-30","자사 공동게시+광고","프로젝트형",151,0,24,0,134,42578,20625,87,18,37,false],
+["2026-04-03","자사 공동게시","프로젝트형",44,0,6,0,20,25472,12986,14,0,null,false],
+["2026-04-06","자사 공동게시+광고","프로젝트형",116,0,12,0,43,43813,22328,38,5,21,false],
+["2026-04-13","자사 공동게시+광고","프로젝트형",158,0,42,0,135,41829,20332,68,13,161,false],
+["2026-04-20","파트너 공동게시+광고","스토리형",240,2,18,0,38,33749,13677,null,null,null,false],
+["2026-04-28","자사 공동게시","프로젝트형",39,0,0,2,11,15912,6755,17,2,1,false],
+["2026-05-04","자사 공동게시","프로젝트형",60,0,15,1,45,34178,16247,35,5,2,false],
+["2026-05-11","자사 공동게시+광고","프로젝트형",178,0,34,0,96,67479,32448,65,11,194,false],
+["2026-05-13","파트너 공동게시+광고","스토리형",491,0,24,2,178,39920,18163,null,null,null,false],
+["2026-05-18","자사 공동게시+광고","렌탈형",77,0,8,4,76,62877,31169,33,11,1160,false],
+["2026-05-21","자사 공동게시+광고","프로젝트형",76,2,19,0,67,52113,28516,18,7,335,false],
+["2026-05-25","자사 공동게시","프로젝트형",157,0,35,31,70,66775,26663,170,8,null,false],
+["2026-06-01","자사 공동게시+광고","프로젝트형",87,1,8,4,52,85045,52353,48,6,509,false],
+["2026-06-08","자사 공동게시+광고","렌탈형",105,0,23,4,60,58489,34174,15,8,360,false],
+["2026-06-15","자사 공동게시","프로젝트형",23,1,8,0,9,19643,8436,14,2,null,false],
+["2026-06-22","자사 공동게시","프로젝트형",67,0,12,1,20,33235,14341,29,3,5,false],
+["2026-06-29","자사 공동게시+광고","프로젝트형",70,0,7,0,37,38832,20417,36,5,366,false],
+["2026-07-06","자사 공동게시","프로젝트형",59,0,15,0,24,32181,11580,32,1,12,false],
+["2026-07-13","자사 공동게시","프로젝트형",92,0,33,2,76,40763,19686,158,6,10,false],
+["2026-07-20","자사 공동게시","프로젝트형",83,1,32,0,44,43814,20499,47,4,3,false],
+["2026-07-27","자사 공동게시","프로젝트형",72,1,6,1,23,28114,12433,40,1,11,false],
+["2026-08-03","자사 공동게시","프로젝트형",104,0,20,2,54,43272,20699,38,9,6,false],
+["2026-08-10","자사 공동게시","렌탈형",62,0,14,1,61,30313,14999,46,10,7,false],
+["2026-08-16","자사 공동게시","스토리형",1565,0,598,46,724,130726,65932,434,44,39,false],
+["2026-08-17","자사 공동게시","프로젝트형",41,0,6,0,15,30032,14356,13,2,2,false],
 ];
-const T={"2026-02-04":"[릴스] 무브먼트랩 Project Team 브랜드 필름","2026-02-06":"블루보틀이 선택한 의자, 그 제작 기록","2026-02-11":"명동 VOCO 호텔 로비","2026-02-16":"한옥에세이 가회","2026-02-23":"WGNB SHLTR 속초","2026-03-02":"틸트 E 라운지 iF 디자인 어워드 본상","2026-03-16":"b.Grid iF 디자인 어워드","2026-03-23":"들꽃숲 카페","2026-03-30":"본지르르 서촌","2026-04-03":"ART OnO 2026 VIP 라운지","2026-04-06":"LG 스마트코티지 죽산모락","2026-04-13":"너와의원","2026-04-20":"비트윈스페이스 THE MAKERS","2026-04-28":"SpaceCup 9.81PARK 제주","2026-05-04":"올리브영 강남 센트럴타운","2026-05-11":"성수율뮤직","2026-05-13":"THE MAKERS — WGNB 백종환 소장","2026-05-18":"서초 e편한세상 1차 48py","2026-05-21":"Mercedes-Benz Studio Seoul Lounge","2026-05-25":"마말리안 다이빙 리플렉스 × 국립현대미술관","2026-06-01":"게임듀오 오피스","2026-06-08":"서울시 미리내집","2026-06-15":"KB증권 스마트오피스","2026-06-22":"남서울 미술관","2026-06-29":"이도다완","2026-07-06":"전시는 작은 테이블 한 점에서 시작됐습니다","2026-07-13":"스위트 룸의 격은 가구의 톤이 정합니다"};
-let posts=RAW.map(r=>({d:r[0],mo:r[0].slice(0,7),e:r[1],t:r[2],like:r[3],cm:r[4],sh:r[5],rp:r[6],save:r[7],views:r[8],reach:r[9],pv:r[10],fo:r[11],link:r[12],out:r[13],n:T[r[0]]}));
+const T={"2026-02-04":"[릴스] 무브먼트랩 Project Team 브랜드 필름","2026-02-06":"블루보틀이 선택한 의자, 그 제작 기록","2026-02-11":"명동 VOCO 호텔 로비","2026-02-16":"한옥에세이 가회","2026-02-23":"WGNB SHLTR 속초","2026-03-02":"틸트 E 라운지 iF 디자인 어워드 본상","2026-03-16":"b.Grid iF 디자인 어워드","2026-03-23":"들꽃숲 카페","2026-03-30":"본지르르 서촌","2026-04-03":"ART OnO 2026 VIP 라운지","2026-04-06":"LG 스마트코티지 죽산모락","2026-04-13":"너와의원","2026-04-20":"비트윈스페이스 THE MAKERS","2026-04-28":"SpaceCup 9.81PARK 제주","2026-05-04":"올리브영 강남 센트럴타운","2026-05-11":"성수율뮤직","2026-05-13":"THE MAKERS — WGNB 백종환 소장","2026-05-18":"서초 e편한세상 1차 48py","2026-05-21":"Mercedes-Benz Studio Seoul Lounge","2026-05-25":"마말리안 다이빙 리플렉스 × 국립현대미술관","2026-06-01":"게임듀오 오피스","2026-06-08":"서울시 미리내집","2026-06-15":"KB증권 스마트오피스","2026-06-22":"남서울 미술관","2026-06-29":"이도다완","2026-07-06":"콜드프레임 서촌 《The Craft of Knotting》","2026-07-13":"파크하얏트 부산 다이아몬드 브릿지 스위트","2026-07-20":"하나은행 영업점","2026-07-27":"1972 삼대치과 라운지","2026-08-03":"유원재 온천 호텔","2026-08-10":"용인 주거 프로젝트","2026-08-16":"THE USERS — 카페 본지르르 서우철 대표","2026-08-17":"무신사 캠퍼스 라운지"};
+let posts=RAW.map(r=>({d:r[0],mo:r[0].slice(0,7),ex:r[1],ad:r[1].includes("광고"),t:r[2],like:r[3],cm:r[4],sh:r[5],rp:r[6],save:r[7],views:r[8],reach:r[9],pv:r[10],fo:r[11],link:r[12],out:r[13],n:T[r[0]]}));
 let period="all",excl=false;
 Chart.defaults.font.family="Pretendard";Chart.defaults.font.size=11;Chart.defaults.color="#969089";
 // value label plugin
 Chart.register({id:"vlab",afterDatasetsDraw(c){if(!c.$vlab)return;const ctx=c.ctx,f=c.$vfmt||(v=>v.toLocaleString()),h=c.options.indexAxis==="y";ctx.save();ctx.font="700 11px Pretendard";ctx.fillStyle="#141414";c.getDatasetMeta(0).data.forEach((el,i)=>{const v=c.data.datasets[0].data[i];if(v==null||v===0&&h)return;if(h){ctx.textAlign="left";ctx.textBaseline="middle";ctx.fillText(f(v),el.x+8,el.y);}else{ctx.textAlign="center";ctx.textBaseline="bottom";ctx.fillText(f(v),el.x,el.y-5);}});ctx.restore();}});
 const charts={},gx={grid:{display:false}},gy={grid:{color:"#eceae3"},border:{display:false}};
-const fil=()=>{let p=posts.slice();if(period==="r3")p=p.filter(x=>["2026-04","2026-05","2026-06"].includes(x.mo));if(excl)p=p.filter(x=>!x.out);return p;};
+const fil=()=>{let p=posts.slice();if(period==="r3"){const m=[...new Set(posts.map(x=>x.mo))].sort().slice(-3);p=p.filter(x=>m.includes(x.mo));}if(excl)p=p.filter(x=>!x.out);return p;};
 const mos=p=>[...new Set(p.map(x=>x.mo))].sort();const ml=m=>(+m.slice(5))+"월";
 function aggMonth(ps,k){const g={};ps.forEach(p=>{(g[p.mo]=g[p.mo]||[]).push(p);});return mos(ps).map(m=>{const a=g[m];if(k==="reach")return Math.round(a.reduce((s,p)=>s+p.reach,0)/a.length);if(k==="sr")return +(a.reduce((s,p)=>s+p.save/p.reach,0)/a.length*100).toFixed(2);if(k==="link")return a.reduce((s,p)=>s+(p.link||0),0);if(k==="fo")return a.reduce((s,p)=>s+(p.fo||0),0);});}
 function bar(id,l,d,c,f,opt){if(charts[id])charts[id].destroy();const ch=new Chart(document.getElementById(id),{type:"bar",data:{labels:l,datasets:[{data:d,backgroundColor:c,borderRadius:7,maxBarThickness:54,...(opt&&opt.ds||{})}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:opt&&opt.horiz?"y":"x",layout:{padding:opt&&opt.horiz?{right:54}:{top:18}},plugins:{legend:{display:false},tooltip:{callbacks:{label:x=>f?f(opt&&opt.horiz?x.parsed.x:x.parsed.y):(opt&&opt.horiz?x.parsed.x:x.parsed.y).toLocaleString()}}},scales:opt&&opt.horiz?{x:{...gy,ticks:{display:false}},y:{...gx,ticks:{font:{size:11,weight:"600"},color:"#3a3a3a"}}}:{x:gx,y:{...gy,ticks:{callback:f||(v=>v.toLocaleString())}}}}});ch.$vlab=true;ch.$vfmt=f||(v=>v.toLocaleString());charts[id]=ch;}
@@ -240,7 +246,7 @@ function render(){
  const byReach=[...ps].sort((a,b)=>b.reach-a.reach)[0];
  const bySr=[...ps].sort((a,b)=>(b.save/b.reach)-(a.save/a.reach))[0];
  const byLink=[...ps].filter(p=>p.link).sort((a,b)=>b.link-a.link)[0];
- const mm=p=>`${+p.d.slice(5,7)}/${+p.d.slice(8)} · ${p.e}`;
+ const mm=p=>`${+p.d.slice(5,7)}/${+p.d.slice(8)} · ${p.ex}`;
  document.getElementById("spot").innerHTML=`
  <div class="scard"><div class="tagline">최고 도달</div><div class="big">${byReach.reach.toLocaleString()}</div><div class="nm">${byReach.n}</div><div class="meta">${mm(byReach)}</div></div>
  <div class="scard"><div class="tagline">최고 저장률</div><div class="big">${(bySr.save/bySr.reach*100).toFixed(2)}%</div><div class="nm">${bySr.n}</div><div class="meta">${mm(bySr)} · 저장 ${bySr.save}</div></div>
@@ -251,12 +257,12 @@ function render(){
  const g={};ps.forEach(p=>{(g[p.mo]=g[p.mo]||[]).push(p);});
  document.getElementById("moTb").innerHTML=mos(ps).map(m=>{const a=g[m],r=Math.round(a.reduce((s,p)=>s+p.reach,0)/a.length),sv=a.reduce((s,p)=>s+p.save,0),sr=+(a.reduce((x,p)=>x+p.save/p.reach,0)/a.length*100).toFixed(2),lk=a.reduce((x,p)=>x+(p.link||0),0),f=a.reduce((x,p)=>x+(p.fo||0),0),li=Math.round(a.reduce((x,p)=>x+p.like,0)/a.length);return `<tr><td class="l">${ml(m)}</td><td>${a.length}</td><td>${r.toLocaleString()}</td><td>${sv}</td><td>${sr}%</td><td>${lk.toLocaleString()}</td><td>${f}</td><td>${li}</td></tr>`;}).join("");
  document.getElementById("moNote").textContent=excl?"블루보틀 이상치 제외 기준":"블루보틀(2/6) 이상치 포함 — 2월 평균이 과대평가될 수 있음";
- const cl=e=>e==="광고"?INK:COLL,tc=e=>e==="광고"?"t-ad":"t-collab",nf=v=>v==null?"–":v.toLocaleString();
+ const cl=p=>p.ad?INK:COLL,tc=p=>p.ad?"t-ad":"t-collab",nf=v=>v==null?"–":v.toLocaleString();
  const srt=[...ps].sort((a,b)=>b.reach-a.reach);
- bar("pfReach",srt.map(p=>p.n),srt.map(p=>p.reach),srt.map(p=>cl(p.e)),kf,{horiz:true});
+ bar("pfReach",srt.map(p=>p.n),srt.map(p=>p.reach),srt.map(p=>cl(p)),kf,{horiz:true});
  const bd=[...ps].sort((a,b)=>b.d.localeCompare(a.d));
- document.getElementById("pfTb").innerHTML=bd.map(p=>{const er=(((p.like||0)+(p.cm||0)+(p.sh||0)+(p.save||0))/p.reach*100).toFixed(2);return `<tr><td class="l">${p.n} <span class="dim">${+p.d.slice(5,7)}/${+p.d.slice(8)}</span></td><td class="l"><span class="tag ${tc(p.e)}">${p.e}</span></td><td class="l">${p.t||"–"}</td><td>${nf(p.views)}</td><td>${nf(p.reach)}</td><td>${nf(p.like)}</td><td>${nf(p.cm)}</td><td>${nf(p.sh)}</td><td>${nf(p.rp)}</td><td>${nf(p.save)}</td><td>${(p.save/p.reach*100).toFixed(2)}%</td><td>${er}%</td><td>${nf(p.pv)}</td><td>${nf(p.fo)}</td><td>${nf(p.link)}</td></tr>`;}).join("");
- document.getElementById("foot").textContent="데이터: Meta 인사이트 캡처 · 구글 시트 실시간 연동 · 게시물 "+posts.length+"건(채용글 제외). 광고·콜라보 게시물의 도달은 유료/협업으로 증폭된 값입니다. 프로필 활동·링크가 비공개인 일부 콜라보 글은 해당 합계에서 빠집니다.";
+ document.getElementById("pfTb").innerHTML=bd.map(p=>{const er=(((p.like||0)+(p.cm||0)+(p.sh||0)+(p.save||0))/p.reach*100).toFixed(2);return `<tr><td class="l">${p.n} <span class="dim">${+p.d.slice(5,7)}/${+p.d.slice(8)}</span></td><td class="l"><span class="tag ${tc(p)}">${p.ex}</span></td><td class="l">${p.t||"–"}</td><td>${nf(p.views)}</td><td>${nf(p.reach)}</td><td>${nf(p.like)}</td><td>${nf(p.cm)}</td><td>${nf(p.sh)}</td><td>${nf(p.rp)}</td><td>${nf(p.save)}</td><td>${(p.save/p.reach*100).toFixed(2)}%</td><td>${er}%</td><td>${nf(p.pv)}</td><td>${nf(p.fo)}</td><td>${nf(p.link)}</td></tr>`;}).join("");
+ document.getElementById("foot").textContent="데이터: Meta 인사이트 캡처 · 구글 시트 실시간 연동 · 게시물 "+posts.length+"건(채용글 제외). '노출 유형'에 '광고'가 포함된 글은 유료로 증폭된 도달입니다. 프로필 활동·링크가 비공개인 일부 글은 해당 합계에서 빠집니다.";
 }
 document.querySelectorAll("#segPeriod button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#segPeriod button").forEach(x=>x.classList.remove("on"));b.classList.add("on");period=b.dataset.v;render();});
 document.getElementById("ckOut").onchange=e=>{excl=e.target.checked;render();};
@@ -270,8 +276,7 @@ function buildFromSheet(rows){
  const hi=rows.findIndex(r=>r.some(c=>norm(c)==="게시일"));if(hi<0)return null;
  const H=rows[hi].map(norm);
  const ix=k=>H.findIndex(h=>h.includes(k));
- const c={d:ix("게시일"),exp:ix("노출"),typ:ix("콘텐츠"),title:ix("주제"),like:ix("좋아요"),cm:ix("댓글"),sh:ix("공유"),rp:ix("리포스트"),sv:ix("저장"),vw:ix("조회"),rc:ix("도달"),pv:ix("프로필방문"),fo:ix("팔로우"),lk:ix("외부링크")};
- if(c.sv===c.rc){/* '저장률'와 '저장' 혼동 방지: 저장은 % 없는 첫 컬럼 */}
+ const c={d:ix("게시일"),exp:H.indexOf("노출유형")>=0?H.indexOf("노출유형"):ix("노출"),typ:ix("콘텐츠"),title:ix("주제"),like:ix("좋아요"),cm:ix("댓글"),sh:ix("공유"),rp:ix("리포스트"),sv:H.indexOf("저장")>=0?H.indexOf("저장"):ix("저장"),vw:ix("조회"),rc:ix("도달"),pv:ix("프로필방문"),fo:ix("팔로우"),lk:ix("외부링크")};
  const N=v=>{v=(v||"").replace(/[^0-9]/g,"");return v===""?null:+v;};
  const out=[];
  for(let i=hi+1;i<rows.length;i++){const r=rows[i];const d=(r[c.d]||"").trim();
@@ -279,8 +284,8 @@ function buildFromSheet(rows){
   if(((r[c.typ]||"")+(r[c.exp]||"")).includes("채용"))continue;
   const rc=N(r[c.rc]);if(rc==null)continue;
   const exp=(r[c.exp]||"").trim();
-  const title=(r[c.title]||"").split("(")[0].trim();
-  out.push({d:d,mo:d.slice(0,7),e:exp.includes("콜라보")?"콜라보":"광고",t:(r[c.typ]||"").trim(),
+  const title=(r[c.title]||"").replace(/\s+/g," ").split("(")[0].trim();
+  out.push({d:d,mo:d.slice(0,7),ex:exp,ad:exp.includes("광고"),t:(r[c.typ]||"").trim(),
    like:N(r[c.like])||0,cm:N(r[c.cm])||0,sh:N(r[c.sh])||0,rp:N(r[c.rp])||0,save:N(r[c.sv])||0,
    views:N(r[c.vw]),reach:rc,pv:N(r[c.pv]),fo:N(r[c.fo]),link:N(r[c.lk]),
    out:d==="2026-02-06"||title.includes("블루보틀"),n:title||d});
